@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Threads - Tienda de Ropa de Lujo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Encabezado -->
+    <header>
+        <div class="logo">Luxury Threads</div>
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Hombres</a></li>
+                <li><a href="#">Mujeres</a></li>
+                <li><a href="#">Marcas</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="search-cart">
+            <input type="text" placeholder="Buscar productos...">
+            <button>Carrito (0)</button>
+        </div>
+    </header>
+
+    <!-- Sección Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Colección de Lujo Auténtico</h1>
+            <p>Envío gratis en pedidos >$200</p>
+            <button class="cta-button">Comprar Ahora</button>
+        </div>
+        <img src="https://via.placeholder.com/800x400?text=Producto+Lujo+(ej.+LV+Bag)" alt="Producto de Lujo">
+    </section>
+
+    <!-- Productos Destacados -->
+    <section class="featured-products">
+        <h2>Productos Destacados</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x300?text=Nike+Jordans" alt="Nike Jordans">
+                <h3>Nike Air Jordan 1 High OG</h3>
+                <p>$250</p>
+                <span class="badge">Auténtico con Garantía</span>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x300?text=Gucci+Sneakers" alt="Gucci Sneakers">
+                <h3>Gucci Ace Sneakers</h3>
+                <p>$400</p>
+                <span class="badge">Auténtico con Garantía</span>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x300?text=Amiri+Jeans" alt="Amiri Jeans">
+                <h3>Amiri Denim Jeans</h3>
+                <p>$350</p>
+                <span class="badge">Auténtico con Garantía</span>
+            </div>
+            <div class="product-card">
+                <img src="https://via.placeholder.com/300x300?text=Rolex+Watch" alt="Rolex Watch">
+                <h3>Rolex Submariner</h3>
+                <p>$8000</p>
+                <span class="badge">Auténtico con Garantía</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Confianza -->
+    <section class="trust-section">
+        <div class="trust-item">
+            <img src="https://via.placeholder.com/100x100?text=SSL" alt="Pago Seguro">
+            <p>Pago Seguro (SSL)</p>
+        </div>
+        <div class="trust-item">
+            <img src="https://via.placeholder.com/100x100?text=Returns" alt="Devoluciones">
+            <p>Devolución en 30 Días</p>
+        </div>
+        <div class="trust-item">
+            <img src="https://via.placeholder.com/100x100?text=Shipping" alt="Envío">
+            <p>Envío Rápido (DHL)</p>
+        </div>
+    </section>
+
+    <!-- Reseñas -->
+    <section class="reviews">
+        <h2>Reseñas de Clientes</h2>
+        <div class="review">
+            <p>"Excelente calidad, llegó en perfecto estado!"</p>
+            <span>★★★★★ - Juan P.</span>
+        </div>
+        <div class="review">
+            <p>"Autenticidad garantizada, lo recomiendo."</p>
+            <span>★★★★★ - María L.</span>
+        </div>
+    </section>
+
+    <!-- Pie de Página -->
+    <footer>
+        <p>&copy; 2023 Luxury Threads. Todos los derechos reservados.</p>
+        <ul>
+            <li><a href="#">Política de Privacidad</a></li>
+            <li><a href="#">Términos de Servicio</a></li>
+            <li><a href="#">Contacto</a></li>
+        </ul>
+        <div class="social">
+            <a href="#">Instagram</a> | <a href="#">TikTok</a>
+        </div>
+    </footer>
+</body>
+</html>
